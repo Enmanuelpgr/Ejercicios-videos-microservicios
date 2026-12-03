@@ -1,0 +1,3 @@
+com\wannacode\product_microservice\controller\ProductController.class
+com\wannacode\product_microservice\repository\ProductRepository.class
+com\wannacode\product_microservice\entity\ProductEntity.class
